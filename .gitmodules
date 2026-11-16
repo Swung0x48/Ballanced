@@ -9,7 +9,7 @@
 	url = https://github.com/Swung0x48/CK2.git
 [submodule "Source/RenderEngine"]
 	path = Source/RenderEngine
-	url = https://github.com/doyaGu/CKRenderEngine.git
+	url = https://github.com/Swung0x48/CKRenderEngine.git
 [submodule "Source/BuildingBlocks"]
 	path = Source/BuildingBlocks
 	url = https://github.com/Swung0x48/CKBuildingBlocks.git
